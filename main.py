@@ -131,4 +131,4 @@ with gr.Blocks() as ui:
         chat, inputs=chatbot, outputs=[chatbot, audio_output, image_output]
     )
 
-ui.launch(inbrowser=True, auth=("ed", "bananas"))
+ui.launch(inbrowser=True, auth=("Victor", "Mathematics_2026"))
